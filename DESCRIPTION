@@ -19,7 +19,6 @@ Suggests:
     ClustImpute,
     covr
 Imports: 
+    data.table,
     ggplot2
-RoxygenNote: 7.1.1
-Depends: 
-    data.table
+Config/roxygen2/version: 8.0.0
