@@ -27,7 +27,7 @@
 #' f <- FeatureImpCluster(res,dat)
 #' plot(f)
 #'
-#' @import data.table
+#' @importFrom data.table := .N copy data.table melt setDT
 #'
 #' @export
 FeatureImpCluster <- function(clusterObj,data,basePred=NULL,predFUN=NULL,sub=1,biter=10) {
